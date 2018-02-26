@@ -8,7 +8,7 @@ The goal of this project was to build a relatively cheap CNC wing foam cutter us
 
 ## Hardware
 The axis pillars and carriages were designed in Sketchup, and 3D printed in PLA.  All of the screws and bolts are 3mm and 5mm hex bolts in order to keep
-the number of different sized to a minimum.  The frame is made out of 2020 200mm aluminum extrusions, and both the X and Y axis use 8mm smooth rods
+the number of different sized to a minimum.  The frame is made out of 2020 20mm aluminum extrusions, and both the X and Y axis use 8mm smooth rods
 and LM8UU bearings.  See the BOM below for the parts used on the initial version.
 
 <img src="https://raw.githubusercontent.com/c-devine/WingGcodeBuilder/snapshots/assets/img/model.png?raw=true" width="320" height="240">
@@ -32,10 +32,12 @@ input to the controller.
 <tr><td>M3 Hex Screw Set 160p</td><td><a href="https://www.aliexpress.com/item/160PC-Metric-Thread-M3-Stainless-Steel-Hex-Bolt-Kit-304-Cap-Nut-Washer-Set-Screw/32794842281.html?spm=a2g0s.9042311.0.0.lHlSds">AliExpress</a></td><td>1 Set</td><td>$7.00</td><td>$7.00</td></tr>
 <tr><td>300mm Steel Rod 8mm</td><td><a href="https://www.aliexpress.com/snapshot/0.html?spm=a2g0s.9042647.6.10.0LBY4V&orderId=86858649340917&productId=32816641684">AliExpress</a></td><td>4</td><td>$4.50</td><td>$18.00</td></tr>
 <tr><td>500mm Steel Rod 8mm</td><td><a href="https://www.aliexpress.com/snapshot/0.html?spm=a2g0s.9042647.6.6.0LBY4V&orderId=86858649330917&productId=32816641684">AliExpress</a></td><td>4</td><td>$6.00</td><td>$24.00</td></tr>
-<tr><td>12pc LM8UU Bearings</td><td><a href="https://www.aliexpress.com/snapshot/0.html?spm=a2g0s.9042647.6.2.0LBY4V&orderId=86858649320917&productId=32434013744">AliExpress</a></td><td>4</td><td>$6.50</td><td>$26.00</td></tr>
-<tr><td>2020 20mm Extruded Aluminum</td><td><a href="https://www.ebay.com/itm/2020-20mm-x-20mm-x-1Meter-Extruded-Aluminum-Beam-for-Kossel-similar-use-as-8020-/331314002721">ebay</a></td><td>4</td><td>$25.00</td><td>$20.00</td></tr>
+<tr><td>12pc LM8UU Bearings</td><td><a href="https://www.aliexpress.com/snapshot/0.html?spm=a2g0s.9042647.6.2.0LBY4V&orderId=86858649320917&productId=32434013744">AliExpress</a></td><td>2</td><td>$6.50</td><td>$13.00</td></tr>
+<tr><td>4pc 2020 20mm Extruded Aluminum</td><td><a href="https://www.ebay.com/itm/2020-20mm-x-20mm-x-1Meter-Extruded-Aluminum-Beam-for-Kossel-similar-use-as-8020-/331314002721">ebay</a></td><td>4</td><td>$5.00</td><td>$20.00</td></tr>
 <tr><td>M5 T Nuts</td><td><a href="https://www.amazon.com/gp/product/B01D83GZ7C/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1">Amazon</a></td><td>1 Set</td><td>$10.00</td><td>$10.00</td></tr>
-<tr><td></td><td></td><td></td><td></td><td>$211.00</td></tr>
+<tr><td>Constant-Force Spring</td><td><a href="https://www.mcmaster.com/#9293K56">McMaster-Car</a></td><td>1</td><td>$8.00</td><td>$8.00</td></tr>
+<tr><td>Bearing 608ZZ Shielded</td><td><a href="https://www.amazon.com/gp/product/B002BBICBK/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1">Amazon</a></td><td>1 pack of 10</td><td>$8.00</td><td>$8.00</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>$213.50</td></tr>
 </table>
 
 _Note: All prices rounded up_
